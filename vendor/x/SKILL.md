@@ -1,8 +1,6 @@
 ---
 name: vendored
-description: Lives under vendor and must not be found
+description: Must not be found
 ---
 
-# Vendored
-
-Throwaway test content.
+Use the reference file.

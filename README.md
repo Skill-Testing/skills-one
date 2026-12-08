@@ -1,2 +1,3 @@
 # skills-one
-Throwaway test content for skills-in-repositories testing
+
+Dummy skills to test Skills in repositories.
