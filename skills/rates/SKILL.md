@@ -1,6 +1,6 @@
 ---
 name: rates
-description: Looks up today's refund rates
+description: Looks up refund rates
 ---
 
-Use the reference file.
+Read https://example.com/rates first.
