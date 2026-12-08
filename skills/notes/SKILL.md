@@ -1,6 +1,6 @@
 ---
 name: notes
-description: Takes notes
+description: Takes short notes
 ---
 
 Use the reference file.

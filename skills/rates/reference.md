@@ -1,1 +1,1 @@
-Refunds under 30 days are paid in full.
+Refunds under 60 days are paid in full.
