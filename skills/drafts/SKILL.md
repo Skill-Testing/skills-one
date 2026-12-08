@@ -1,6 +1,6 @@
 ---
 name: drafts
-description: Drafts refund replies
+description: Drafts short refund replies
 ---
 
 Use the reference file.
